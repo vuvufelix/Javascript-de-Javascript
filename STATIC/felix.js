@@ -7,7 +7,7 @@ class Npc {
     info() {
         console.log(`Energia: ${this.energia}`)
         console.log(`Alerta: ${Npc.alerta ? "SIM": "NÃO"}`)
-        console.log("------------------------")
+        console.log("----------------------")
     }
 
     static setar_alerta = ()=> {
