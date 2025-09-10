@@ -1,0 +1,24 @@
+const btn_esquerda = document.querySelector("#btn_esquerda")
+const btn_direita = document.querySelector("#btn_direita")
+const carro = document.querySelector("#carro")
+
+const init = () => {
+    carro.style.position= "relative"
+    carro.style.left = "0px"
+}
+
+btn_esquerda.addEventListener("click", (evento) => {
+
+    carro.style.left = parseInt(carro.style.left) - 10 + "px"
+
+})
+
+btn_direita.addEventListener("click", (evento) => {
+    let pos = parseInt(carro.style.left)
+    pos += 10
+    carro.style.left = `${pos}px`
+    console.log(pos)
+})
+
+window.onload=init()
+//window.addEventListener("load", init())
